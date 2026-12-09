@@ -1,0 +1,24 @@
+# Imagenes 360 (las entrega otro grupo; pesan mucho)
+360/
+panoramas/
+*.tif
+*.tiff
+*.psd
+
+# Informes y anexos de la practica: contienen datos personales (cedula, firmas)
+informes-practicas/*
+!informes-practicas/.gitkeep
+
+# PDF de anexos, cartas y solicitudes
+Anexo*.pdf
+Carta*.pdf
+Solicitud*.pdf
+
+# Archivos temporales de Office
+~$*
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
