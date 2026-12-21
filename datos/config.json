@@ -1,0 +1,10 @@
+{
+  "nota": "Configuración editable por la UTEQ sin tocar código ni base de datos.",
+  "codigo_regalo": {
+    "activo": false,
+    "texto": "Texto que se muestra al visitante (lo define la UTEQ)",
+    "enlace": null,
+    "fecha_inicio": null,
+    "fecha_fin": null
+  }
+}
