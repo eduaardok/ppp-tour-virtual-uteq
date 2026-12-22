@@ -1,0 +1,48 @@
+{
+  "version": "0.1",
+  "nota": "DATOS DE EJEMPLO. Las preguntas reales salen del banco de preguntas (A6).",
+  "rutas": [
+    {
+      "id": "ruta-laboratorios",
+      "nombre": "Laboratorios (ejemplo)",
+      "interes": "laboratorios",
+      "escenas": ["adm-entrada-01", "fci-lab-01"]
+    }
+  ],
+  "misiones": [
+    {
+      "id": "m-trivia-01",
+      "tipo": "trivia",
+      "titulo": "Conoce el laboratorio",
+      "escena": "fci-lab-01",
+      "puntos": 10,
+      "recompensa_punto": "fci-lab-01-p1",
+      "preguntas": [
+        {
+          "id": "m-trivia-01-q1",
+          "enunciado": "Pregunta de ejemplo",
+          "opciones": ["Opción A", "Opción B", "Opción C"],
+          "correcta": 1,
+          "fuente": "https://ejemplo.invalid/fuente"
+        }
+      ]
+    },
+    {
+      "id": "m-ruta-01",
+      "tipo": "ruta",
+      "titulo": "Recorre los laboratorios",
+      "ruta": "ruta-laboratorios",
+      "puntos": 20,
+      "recompensa_punto": null
+    },
+    {
+      "id": "m-explora-01",
+      "tipo": "exploracion",
+      "titulo": "Encuentra el punto escondido",
+      "escena": "adm-entrada-01",
+      "objetivo_punto": "adm-entrada-01-p1",
+      "puntos": 5,
+      "recompensa_punto": "adm-entrada-01-p1"
+    }
+  ]
+}

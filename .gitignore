@@ -22,3 +22,11 @@ Solicitud*.pdf
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Imagenes 360 de prueba: solo en local
+recursos-prueba/*
+!recursos-prueba/README.md
+
+# Editores y salidas locales del visor
+.vscode/
+tour/output/

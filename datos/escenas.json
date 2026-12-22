@@ -1,0 +1,60 @@
+{
+  "version": "0.1",
+  "nota": "DATOS DE EJEMPLO. Nombres, textos y coordenadas son ficticios; se reemplazan con el catálogo real (B6) y las fichas (B8).",
+  "escena_inicial": "adm-entrada-01",
+  "zonas": [
+    { "id": "adm", "nombre": "Zona administrativa (ejemplo)" },
+    { "id": "fci", "nombre": "Facultad de ejemplo" }
+  ],
+  "escenas": [
+    {
+      "id": "adm-entrada-01",
+      "nombre": "Entrada principal (ejemplo)",
+      "zona": "adm",
+      "imagen": "adm-entrada-01.jpg",
+      "vista_inicial": { "pan": 0, "tilt": 0, "fov": 90 },
+      "mapa": { "x": 0.50, "y": 0.85 },
+      "enlaces": [
+        { "destino": "fci-lab-01", "pan": 45, "tilt": -5, "etiqueta": "Ir al laboratorio" }
+      ],
+      "puntos_info": [
+        {
+          "id": "adm-entrada-01-p1",
+          "tipo": "ficha",
+          "pan": -30,
+          "tilt": 0,
+          "titulo": "Entrada principal",
+          "ficha": {
+            "texto": "Texto de ejemplo. La ficha real se redacta en B8 con fuentes públicas.",
+            "imagen": "fichas/adm-entrada-01-p1.jpg",
+            "fuente": "https://ejemplo.invalid/fuente"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fci-lab-01",
+      "nombre": "Laboratorio 1 (ejemplo)",
+      "zona": "fci",
+      "imagen": "fci-lab-01.jpg",
+      "vista_inicial": { "pan": 90, "tilt": 0, "fov": 90 },
+      "mapa": { "x": 0.30, "y": 0.40 },
+      "enlaces": [
+        { "destino": "adm-entrada-01", "pan": 200, "tilt": -5, "etiqueta": "Volver a la entrada" }
+      ],
+      "puntos_info": [
+        {
+          "id": "fci-lab-01-p1",
+          "tipo": "video",
+          "pan": 120,
+          "tilt": 5,
+          "titulo": "Video del laboratorio",
+          "video": {
+            "url": "https://ejemplo.invalid/video",
+            "fuente": "Video ya publicado por la UTEQ (por definir)"
+          }
+        }
+      ]
+    }
+  ]
+}
