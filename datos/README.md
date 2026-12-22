@@ -29,7 +29,7 @@ Si un campo cambia, se actualiza este documento en el mismo PR.
 | `rutas[]` | lista | `id`, `nombre`, `interes` (laboratorios, facultades, deportes, servicios), `escenas` (en orden) |
 | `misiones[].tipo` | texto | `trivia`, `ruta` o `exploracion` |
 | `misiones[].puntos` | número | Puntos fijos al completar la misión |
-| `misiones[].recompensa_ficha` | texto o null | ID del punto informativo que se desbloquea |
+| `misiones[].recompensa_punto` | texto o null | ID del punto informativo que se desbloquea |
 | `escena` | texto | Para `trivia` y `exploracion`: escena donde ocurre |
 | `ruta` | texto | Para `ruta`: ID de la ruta a recorrer |
 | `objetivo_punto` | texto | Para `exploracion`: punto que hay que encontrar |

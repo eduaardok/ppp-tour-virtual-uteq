@@ -11,10 +11,10 @@ erDiagram
     PUNTO_INFO ||--o| FICHA : "muestra (tipo ficha)"
     RUTA ||--o{ RUTA_ESCENA : incluye
     ESCENA ||--o{ RUTA_ESCENA : "aparece en"
-    ESCENA ||--o{ MISION : "ocurre en"
-    RUTA ||--o{ MISION : "se recorre en"
+    ESCENA |o--o{ MISION : "ocurre en"
+    RUTA |o--o{ MISION : "se recorre en"
     MISION ||--o{ PREGUNTA : tiene
-    PUNTO_INFO ||--o{ MISION : "es recompensa de"
+    PUNTO_INFO |o--o{ MISION : "es recompensa de"
     ESCENA ||--|| QR : "se abre con"
 
     ZONA {
@@ -91,6 +91,10 @@ erDiagram
 
 ## Notas para B3
 
+- **Pendiente de completar en el modelo:**
+  - Relación de `MISION.objetivo_punto_id` con `PUNTO_INFO` (opcional, solo para misiones de exploración).
+  - Campo de visión inicial en `ESCENA` (`vista_inicial.fov` en `escenas.json`).
+  - Fuente del video en `PUNTO_INFO` (`video.fuente` en `escenas.json`).
 - `PREGUNTA.opciones` está como texto para el boceto; puede ir a una tabla `OPCION` aparte.
 - `QR` se puede derivar del ID de la escena; mantenerla como tabla solo si se guardan datos extra (ubicación física del cartel, fecha de impresión).
 - **Fuera del modelo:** el progreso del visitante (queda en su dispositivo) y el código de regalo (va en `config.json`).

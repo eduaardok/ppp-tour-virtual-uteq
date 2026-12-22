@@ -16,7 +16,7 @@
       "titulo": "Conoce el laboratorio",
       "escena": "fci-lab-01",
       "puntos": 10,
-      "recompensa_ficha": "fci-lab-01-p1",
+      "recompensa_punto": "fci-lab-01-p1",
       "preguntas": [
         {
           "id": "m-trivia-01-q1",
@@ -33,7 +33,7 @@
       "titulo": "Recorre los laboratorios",
       "ruta": "ruta-laboratorios",
       "puntos": 20,
-      "recompensa_ficha": null
+      "recompensa_punto": null
     },
     {
       "id": "m-explora-01",
@@ -42,7 +42,7 @@
       "escena": "adm-entrada-01",
       "objetivo_punto": "adm-entrada-01-p1",
       "puntos": 5,
-      "recompensa_ficha": "adm-entrada-01-p1"
+      "recompensa_punto": "adm-entrada-01-p1"
     }
   ]
 }
